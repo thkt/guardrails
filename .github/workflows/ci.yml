@@ -244,7 +244,7 @@ jobs:
       - name: Install cargo-deny
         uses: taiki-e/install-action@5b4d68e2e660441203ab128a23676f1e4faf1532 # v2.86.3
         with:
-          tool: cargo-deny@0.19.6
+          tool: cargo-deny@0.22.3
 
       - name: Install cargo-audit
         uses: taiki-e/install-action@5b4d68e2e660441203ab128a23676f1e4faf1532 # v2.86.3
